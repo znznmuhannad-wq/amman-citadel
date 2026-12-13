@@ -1,0 +1,9 @@
+{
+  "name": "amman-citadel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "القلعة تحكي — Amman Citadel visitor guide (Unit 33 collaborative project)",
+  "scripts": { "start": "serve -s . -l ${PORT:-3000}" },
+  "dependencies": { "serve": "^14.2.4" },
+  "engines": { "node": ">=18" }
+}
