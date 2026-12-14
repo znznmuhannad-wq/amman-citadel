@@ -1,0 +1,57 @@
+// Proposal section for decision makers — six languages
+window.PROP={
+ar:{nav:"المقترح",title:"مقترح للجهات المعنية",
+ lead:"هذا الموقع جزء من مقترح متكامل لتحسين تجربة زوار جبل القلعة ومتحف الآثار الأردني، نقدّمه إلى وزارة السياحة والآثار ودائرة الآثار العامة والجهات الداعمة لمشاريع التراث.",
+ cols:[
+  {k:"01",h:"ما رصدناه",items:["لا يوجد من يشرح داخل المتحف، وعند المدخل لافتة تمنع الشرح.","بطاقات القطع متفاوتة في الشكل والحجم واللغة.","إضاءة مختلطة ووهج على الزجاج يخفي القطع.","رموز QR على لوحات الموقع تفتح ملفات PDF ثابتة غير مهيأة للهاتف."]},
+  {k:"02",h:"ما نقترحه",items:["المرحلة الأولى: دليل رقمي بست لغات، وتجديد رموز QR لتوصل إليه، وبروشور وبطاقات موحّدة.","المرحلة الثانية: تحديث الإضاءة وفق معايير حفظ المقتنيات.","المرحلة الثالثة: سرد القاعات فصولًا مترابطة، وتطوير متجر الهدايا."]},
+  {k:"03",h:"ما هو جاهز الآن",items:["هذا الدليل الرقمي بست لغات مع رمز QR للتذكرة.","تصميم البروشور المطبوع.","لوحة مقترح القاعات والإضاءة والبطاقة الموحّدة.","تصاميم تذكارات متجر الهدايا، وفيديو ترويجي."]}],
+ needH:"ما يحتاجه التنفيذ",
+ need:["مراجعة دائرة الآثار العامة للمحتوى واعتماده","مراجعة الترجمات من متحدثين أصليين","عروض أسعار للإضاءة والطباعة","مسح دقيق لمواقع المعالم لتحديث الخريطة"],
+ dl:[["لوحة المقترح","PDF · A3"],["البروشور","PDF · A4"]]},
+en:{nav:"Proposal",title:"A proposal for decision makers",
+ lead:"This website is part of a complete proposal to improve the visitor experience at the Amman Citadel and the Jordan Archaeological Museum, addressed to the Ministry of Tourism and Antiquities, the Department of Antiquities and heritage funders.",
+ cols:[
+  {k:"01",h:"What we observed",items:["No one explains the collection inside the museum, and a sign at the entrance prohibits explanation.","Object labels vary in format, size and language.","Mixed lighting and glare on the glass hide the objects.","QR codes on the site panels open static PDF files that are not made for phones."]},
+  {k:"02",h:"What we propose",items:["Phase 1: a six-language digital guide, renewed QR codes that lead to it, a brochure and unified labels.","Phase 2: lighting upgraded to collection-care standards.","Phase 3: the halls retold as connected chapters, and a better gift shop."]},
+  {k:"03",h:"Ready today",items:["This six-language digital guide with a ticket QR code.","The printed brochure design.","The halls, lighting and unified-label proposal board.","Gift-shop souvenir designs and a promotional video."]}],
+ needH:"What implementation needs",
+ need:["Content review and approval by the Department of Antiquities","Native-speaker review of translations","Quotes for lighting and printing","An accurate survey of monument positions for the map"],
+ dl:[["Proposal board","PDF · A3"],["Brochure","PDF · A4"]]},
+fr:{nav:"Proposition",title:"Une proposition pour les décideurs",
+ lead:"Ce site fait partie d’une proposition complète visant à améliorer l’expérience des visiteurs de la Citadelle d’Amman et du Musée archéologique jordanien, adressée au ministère du Tourisme et des Antiquités, au Département des Antiquités et aux financeurs du patrimoine.",
+ cols:[
+  {k:"01",h:"Nos constats",items:["Personne n’explique la collection dans le musée, et un panneau à l’entrée interdit les explications.","Les cartels varient en format, en taille et en langue.","Un éclairage hétérogène et des reflets sur les vitrines masquent les objets.","Les QR codes des panneaux ouvrent des PDF statiques non adaptés au téléphone."]},
+  {k:"02",h:"Notre proposition",items:["Phase 1 : un guide numérique en six langues, des QR codes renouvelés qui y mènent, une brochure et des cartels unifiés.","Phase 2 : un éclairage conforme aux normes de conservation.","Phase 3 : des salles racontées en chapitres reliés et une meilleure boutique."]},
+  {k:"03",h:"Déjà prêt",items:["Ce guide numérique en six langues avec QR code sur le billet.","La maquette de la brochure imprimée.","Le panneau de proposition pour les salles, l’éclairage et le cartel unifié.","Les souvenirs de la boutique et une vidéo promotionnelle."]}],
+ needH:"Ce que la mise en œuvre exige",
+ need:["Relecture et validation du contenu par le Département des Antiquités","Relecture des traductions par des locuteurs natifs","Devis pour l’éclairage et l’impression","Un relevé précis des monuments pour la carte"],
+ dl:[["Panneau de proposition","PDF · A3"],["Brochure","PDF · A4"]]},
+it:{nav:"Proposta",title:"Una proposta per i decisori",
+ lead:"Questo sito fa parte di una proposta completa per migliorare l’esperienza dei visitatori della Cittadella di Amman e del Museo archeologico giordano, rivolta al Ministero del Turismo e delle Antichità, al Dipartimento delle Antichità e ai finanziatori del patrimonio.",
+ cols:[
+  {k:"01",h:"Cosa abbiamo osservato",items:["Nessuno spiega la collezione nel museo, e un cartello all’ingresso vieta le spiegazioni.","Le didascalie variano per formato, dimensione e lingua.","Luce disomogenea e riflessi sulle vetrine nascondono gli oggetti.","I QR code dei pannelli aprono PDF statici non pensati per il telefono."]},
+  {k:"02",h:"Cosa proponiamo",items:["Fase 1: una guida digitale in sei lingue, QR code rinnovati che vi rimandano, una brochure e didascalie uniformi.","Fase 2: illuminazione secondo gli standard di conservazione.","Fase 3: sale raccontate come capitoli collegati e un negozio migliore."]},
+  {k:"03",h:"Già pronto",items:["Questa guida digitale in sei lingue con QR code sul biglietto.","Il progetto della brochure stampata.","La tavola di proposta per sale, luci e didascalia uniforme.","I souvenir per il negozio e un video promozionale."]}],
+ needH:"Cosa serve per realizzarlo",
+ need:["Revisione e approvazione dei contenuti da parte del Dipartimento delle Antichità","Revisione delle traduzioni da parte di madrelingua","Preventivi per illuminazione e stampa","Un rilievo preciso dei monumenti per la mappa"],
+ dl:[["Tavola di proposta","PDF · A3"],["Brochure","PDF · A4"]]},
+es:{nav:"Propuesta",title:"Una propuesta para quienes deciden",
+ lead:"Este sitio forma parte de una propuesta completa para mejorar la experiencia de los visitantes de la Ciudadela de Amán y del Museo Arqueológico de Jordania, dirigida al Ministerio de Turismo y Antigüedades, al Departamento de Antigüedades y a quienes financian el patrimonio.",
+ cols:[
+  {k:"01",h:"Lo que observamos",items:["Nadie explica la colección dentro del museo, y un cartel en la entrada prohíbe las explicaciones.","Las cartelas varían en formato, tamaño e idioma.","Iluminación desigual y reflejos en las vitrinas ocultan las piezas.","Los códigos QR de los paneles abren PDF estáticos que no están pensados para el móvil."]},
+  {k:"02",h:"Lo que proponemos",items:["Fase 1: una guía digital en seis idiomas, códigos QR renovados que llevan a ella, un folleto y cartelas unificadas.","Fase 2: iluminación según normas de conservación.","Fase 3: salas contadas como capítulos conectados y una tienda mejor."]},
+  {k:"03",h:"Listo hoy",items:["Esta guía digital en seis idiomas con código QR en la entrada.","El diseño del folleto impreso.","El panel de propuesta para salas, iluminación y cartela unificada.","Los recuerdos para la tienda y un vídeo promocional."]}],
+ needH:"Lo que necesita la ejecución",
+ need:["Revisión y aprobación del contenido por el Departamento de Antigüedades","Revisión de las traducciones por hablantes nativos","Presupuestos de iluminación e impresión","Un levantamiento preciso de los monumentos para el mapa"],
+ dl:[["Panel de propuesta","PDF · A3"],["Folleto","PDF · A4"]]},
+ko:{nav:"제안",title:"관계 기관을 위한 제안",
+ lead:"이 웹사이트는 암만 성채와 요르단 고고학 박물관의 관람 경험을 개선하기 위한 종합 제안의 일부로, 관광유물부와 유물청, 그리고 문화유산 후원 기관을 대상으로 합니다.",
+ cols:[
+  {k:"01",h:"현장에서 확인한 점",items:["박물관 안에는 설명해 주는 사람이 없고, 입구에는 설명을 금지하는 안내판이 있습니다.","유물 라벨의 형식, 크기, 언어가 제각각입니다.","혼합 조명과 유리 반사가 유물을 가립니다.","현장 안내판의 QR 코드는 휴대폰에 맞지 않는 고정 PDF 파일로 연결됩니다."]},
+  {k:"02",h:"제안 내용",items:["1단계: 6개 언어 디지털 가이드, 이곳으로 연결되는 새 QR 코드, 브로셔와 통일된 라벨.","2단계: 유물 보존 기준에 맞춘 조명 개선.","3단계: 서로 이어지는 장으로 전시실 재구성, 기념품점 개선."]},
+  {k:"03",h:"지금 준비된 것",items:["티켓 QR 코드가 포함된 6개 언어 디지털 가이드.","인쇄용 브로셔 디자인.","전시실·조명·통일 라벨 제안 보드.","기념품 디자인과 홍보 영상."]}],
+ needH:"실행에 필요한 것",
+ need:["유물청의 콘텐츠 검토 및 승인","원어민의 번역 검토","조명 및 인쇄 견적","지도 개선을 위한 유적 위치 정밀 측량"],
+ dl:[["제안 보드","PDF · A3"],["브로셔","PDF · A4"]]}
+};

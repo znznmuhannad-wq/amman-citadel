@@ -3,6 +3,8 @@
 دليل رقمي لزوار جبل القلعة ومتحف الآثار الأردني في عمّان، يُفتح من رمز QR على التذكرة.
 مشروع أكاديمي غير رسمي — Pearson BTEC HND Art & Design, Unit 33: Applied Practice – Collaborative Project (LTUC / SAE Amman).
 
+**الموقع:** https://amman-citadel.netlify.app
+
 **الفريق:** زينة العيسة (24043908) · سوسن أبو خضير (24044951)
 
 ## المحتوى

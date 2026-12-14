@@ -18,7 +18,7 @@ img{display:block;max-width:100%}
 .wrap{width:min(1180px,100% - 36px);margin-inline:auto}
 .h{display:block;margin:0}.h svg{display:block;height:1em;width:auto;max-width:100%}
 .kh{display:block;font-family:"Apple SD Gothic Neo","Noto Serif KR","Noto Sans KR",serif;font-weight:800;font-size:.6em;line-height:1.25}
-.eyebrow{font-family:var(--en);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;color:var(--logs);direction:ltr;unicode-bidi:isolate}
+.eyebrow{font-family:var(--ar);font-weight:500;font-size:15px;color:var(--logs)}
 section{padding:64px 0;position:relative}
 .sh{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;margin-bottom:30px}
 .sh .h{font-size:clamp(54px,9vw,84px);color:var(--bark)}.sh .h svg{margin-inline:auto}
@@ -52,6 +52,7 @@ section>.wrap{position:relative;z-index:1}
 .langmenu button{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;width:100%;padding:10px 12px;border-radius:9px;cursor:pointer;font-size:15px;min-height:44px}
 .langmenu button:hover,.langmenu button[aria-selected=true]{background:var(--paper)}
 .langmenu small{color:var(--muted);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+.nav a{flex:0 0 auto}@media (max-width:1280px){.nav a{font-size:13.5px;padding:8px 7px}}@media (max-width:1200px){.nav a[href="#about"],.nav a[href="#map"]{display:none}}
 @media (max-width:900px){.nav{display:none}.bar .in{justify-content:space-between}}
 @media (max-width:520px){.logo .h{font-size:36px}.logo .mk{width:24px;height:24px}#langLabel{display:none}.lang{padding:0 12px}.lang::after{content:attr(data-code);font-size:13px;text-transform:uppercase}}
 </style>
@@ -114,7 +115,7 @@ html:not([lang=ar]) .copy h1{font-size:clamp(44px,5.6vw,70px)}
     </figure>
     <div class="copy">
       <div class="welcome" data-t="welcome"></div>
-      <span class="eyebrow">Amman Citadel · Jabal al-Qal'a</span>
+      <span class="eyebrow" data-eb="1"></span>
       <h1 class="h" data-h="brand"></h1>
       <p class="lead" data-t="heroLead"></p>
       <div class="btns"><a class="btn p" href="#time" data-t="ctaStart"></a><a class="btn g" href="#map" data-nav="navMap"></a></div>
@@ -180,7 +181,7 @@ html:not([lang=ar]) .copy h1{font-size:clamp(44px,5.6vw,70px)}
       <div class="blk"><span class="h" data-h="qaf"></span></div>
     </div>
     <div class="tx">
-      <span class="eyebrow" style="color:var(--sand)">Layers of reuse</span>
+      
       <h2 class="h" data-h="story" style="margin-top:10px"></h2>
       <p id="storyP"></p>
       <div class="strata" id="strata"></div>
@@ -350,7 +351,7 @@ html[lang=ar] .fact b{font-family:var(--ar);font-size:34px}
   <div class="pat" id="tkPat" style="opacity:.05"></div>
   <div class="wrap"><div class="sh"><h2 class="h" data-h="ticket"></h2><p data-t="ticketLead"></p></div>
     <div class="ticket-wrap"><div class="ticket">
-      <div class="main"><span class="eyebrow">Amman Citadel · Jabal al-Qal'a</span><div class="h" data-h="brand"></div>
+      <div class="main"><span class="eyebrow" data-eb="1"></span><div class="h" data-h="brand"></div>
         <div class="row"><div><b data-tk="lbl1"></b><span data-tk="v1"></span></div><div><b data-tk="lbl2"></b><span data-tk="v2"></span></div><div><b data-tk="lbl3"></b><span data-tk="v3"></span></div></div></div>
       <div class="stub"><div class="qr" id="qr"></div><small data-tk="scan"></small></div>
     </div></div>
@@ -367,6 +368,37 @@ html[lang=ar] .fact b{font-family:var(--ar);font-size:34px}
 .rights{font-size:13.5px;color:#BFAE98;margin-top:22px}
 footer{background:var(--bark);color:#BFAE98;text-align:center;font-size:13px;padding:0 0 28px}
 </style>
+<!-- ============ PROPOSAL ============ -->
+<style>
+#proposal{background:var(--birch)}
+.prop-lead{max-width:860px;margin:0 auto 40px;text-align:center;font-size:18px;line-height:1.85;color:#4A3428}
+.prop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid rgba(55,31,23,.18)}
+.pc{padding:28px 26px 30px;border-inline-start:1px solid rgba(55,31,23,.18)}
+.pc:first-child{border-inline-start:0}
+.pc .k{font:500 italic 30px var(--en);color:var(--logs)}
+.pc h3{margin:6px 0 14px;font-size:21px}
+.pc ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.pc li{font-size:15.5px;line-height:1.75;color:#4A3428;padding-inline-start:18px;position:relative}
+.pc li::before{content:"";position:absolute;inset-inline-start:0;top:.72em;width:7px;height:7px;background:var(--logs);transform:rotate(45deg)}
+.need{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:var(--bark);color:var(--birch);padding:28px 30px;margin-top:8px}
+.need h3{margin:0 0 12px;font-size:19px}
+.need ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px}
+.need li{font-size:15px;color:#E6DACA}
+.dls{display:flex;gap:12px;flex-wrap:wrap}
+.dl{display:flex;flex-direction:column;gap:2px;min-width:170px;padding:14px 18px;background:var(--birch);color:var(--bark);text-decoration:none;border-radius:4px}
+.dl b{font-size:16px}.dl small{font:500 13px var(--en);color:var(--logs);unicode-bidi:isolate}
+.dl:hover{background:#fff}
+@media (max-width:900px){.prop{grid-template-columns:1fr}.pc{border-inline-start:0;border-top:1px solid rgba(55,31,23,.18)}.pc:first-child{border-top:0}.need{grid-template-columns:1fr}}
+</style>
+<section id="proposal">
+  <div class="wrap">
+    <div class="sh"><h2 class="h" data-h="prop"></h2></div>
+    <p class="prop-lead" id="propLead"></p>
+    <div class="prop" id="propCols"></div>
+    <div class="need"><div><h3 id="needH"></h3><ul id="needL"></ul></div><div class="dls" id="dls"></div></div>
+  </div>
+</section>
+
 <section id="about" class="dark">
   <div class="wrap about">
     <div class="sh"><h2 class="h" data-h="about"></h2></div>
@@ -377,9 +409,19 @@ footer{background:var(--bark);color:#BFAE98;text-align:center;font-size:13px;pad
   </div>
 </section>
 </main>
+<style>
+/* formal finish: tighter corners, calmer buttons */
+.btn{border-radius:4px}
+.fig,.inf,.layer,.look,.lens img,.obj,.fact,.stop,.mapcard,.langmenu,.disc{border-radius:6px}
+.era-btn{border-radius:4px}
+.era-card,.win,.mapbox{border-radius:8px}
+.maptools button{border-radius:4px}
+.langmenu button{border-radius:4px}
+</style>
 <footer><div class="weave" id="w2" style="margin-bottom:22px"></div>LTUC · Pearson BTEC HND · Unit 33 — 2026</footer>
 
 <script src="motifs.js"></script>
+<script src="proposal.js"></script>
 <script src="headings.js"></script>
 <script src="content.js"></script>
 <script src="content2.js"></script>
@@ -434,7 +476,7 @@ function texts(){const u=U();document.querySelectorAll('[data-t]').forEach(el=>{
   document.querySelectorAll('[data-anno]').forEach(el=>{el.textContent=K().anno[+el.dataset.anno]});
   $('langLabel').textContent=LANGS.find(l=>l[0]===L)[1];$('lang').dataset.code=L;
   $('langMenu').innerHTML=LANGS.map(([c,n])=>`<li><button type="button" role="option" lang="${c}" data-l="${c}" aria-selected="${c===L}">${n}<small>${c}</small></button></li>`).join('');
-  $('nav').innerHTML=[['plan','navPlan'],['time','navTime'],['map','navMap'],['route','navRoute'],['museum','navMuseum'],['shop','navShop'],['about','navAbout']].map(([h,k])=>`<a href="#${h}">${esc(u[k])}</a>`).join('');
+  $('nav').innerHTML=[['plan','navPlan'],['time','navTime'],['map','navMap'],['route','navRoute'],['museum','navMuseum'],['shop','navShop'],['proposal','navProp'],['about','navAbout']].map(([h,k])=>`<a href="#${h}">${esc(k==='navProp'?window.PROP[L].nav:u[k])}</a>`).join('');
   $('figs').innerHTML=K().heroFigs.map(([n,t])=>`<div class="fig"><b>${n}</b><span>${esc(t)}</span></div>`).join('');
   $('mapHint').textContent=K().mapHint;$('mapNote').textContent=K().mapNote;$('mapReset').textContent=K().mapReset;
   $('storyP').textContent=K().story;$('winP').textContent=K().windowP;
@@ -459,6 +501,12 @@ function facts(){const px=['diamond','star','hooks','iris','cypress','diamond'];
 function museum(){$('objs').innerHTML=D.objects.map((o,i)=>{const t=tr(o,i,'objects');return `<article class="obj rv"><img src="img/${o.img}" alt="${esc(t[0])}" loading="lazy"><div class="t"><h4>${esc(t[0])}</h4><p>${esc(t[1])}</p></div></article>`}).join('');
   $('lens').innerHTML=D.lens.map(f=>`<img class="rv" src="img/${f}" alt="" loading="lazy">`).join('');}
 function shop(){$('mags').innerHTML=D.shop.map(f=>`<img class="rv" src="img/shop/${f}.png" alt="" loading="lazy">`).join('');}
+const EB={ar:"عمّان · جبل القلعة",en:"Amman · Jabal al-Qal'a",fr:"Amman · Jabal al-Qal'a",it:"Amman · Jabal al-Qal'a",es:"Amán · Jabal al-Qal'a",ko:"암만 · 자발 알칼아"};
+function prop(){const P=window.PROP[L];document.querySelectorAll('[data-eb]').forEach(e=>e.textContent=EB[L]);
+  $('propLead').textContent=P.lead;
+  $('propCols').innerHTML=P.cols.map(c=>`<div class="pc"><div class="k">${c.k}</div><h3>${esc(c.h)}</h3><ul>${c.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+  $('needH').textContent=P.needH;$('needL').innerHTML=P.need.map(i=>`<li>${esc(i)}</li>`).join('');
+  const f=['docs/proposal-board-A3.pdf','docs/brochure-A4.pdf'];$('dls').innerHTML=P.dl.map((d,i)=>`<a class="dl" href="${f[i]}" target="_blank" rel="noopener"><b>${esc(d[0])}</b><small>${d[1]}</small></a>`).join('');}
 function sources(){$('srcs').innerHTML=D.sources.map(s=>`<li>${esc(s)}</li>`).join('');}
 let map=null,mapLoading=false;
 function mapCard(i){const s=allStops()[i];const c=$('mapcard');c.hidden=false;const first=s.t[1].split(/(?<=[.。!؟])\s/)[0];
@@ -478,7 +526,7 @@ let rio;function reveal(){if(!window.gsap||reduce||!('IntersectionObserver' in w
   document.querySelectorAll('.rv').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)return;gsap.set(el,{opacity:0,y:22});rio.observe(el);});}
 function render(){document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
   document.title=(L==='ar'?'القلعة تحكي':L==='en'?'The Citadel Speaks':X[L].heads.brand)+' | Amman Citadel';
-  heads();texts();plan();timeline();stops();facts();museum();shop();sources();(function(){var u=location.href.split('#')[0]+'#ticket';try{if(window.qrcode&&/^https?:/.test(location.protocol)&&!/claude\.ai|claudeusercontent/.test(location.host)){var q=qrcode(0,'M');q.addData(u);q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true}).replace(/fill="#000000"/g,'fill="#371f17"');return}}catch(e){}if(window.QR_SVG)$('qr').innerHTML=window.QR_SVG})();
+  heads();texts();plan();timeline();stops();facts();museum();shop();prop();sources();(function(){var u=location.href.split('#')[0]+'#ticket';try{if(window.qrcode&&/^https?:/.test(location.protocol)&&!/claude\.ai|claudeusercontent/.test(location.host)){var q=qrcode(0,'M');q.addData(u);q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true}).replace(/fill="#000000"/g,'fill="#371f17"');return}}catch(e){}if(window.QR_SVG)$('qr').innerHTML=window.QR_SVG})();
   if(map)document.querySelectorAll('.pin').forEach(p=>{const s=allStops()[+p.dataset.i];p.title=s.t[0];p.setAttribute('aria-label',s.t[0])});
   $('mapcard').hidden=true;reveal();}
 const lb=$('lang'),lm=$('langMenu');
